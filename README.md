@@ -1,6 +1,7 @@
 # Al-Dhafra-Living-Campus
 *Beyond the classroom. Beyond the festival.*
-*A community-focused initiative connecting UAE universities with Al Dhafra through academic field trips, student outings and exclusive experiences.*
+
+A community-focused initiative connecting UAE universities with Al Dhafra through academic field trips, student outings and exclusive experiences.
 
 **Tatweer Hackathon 2026 | Track 2: Community**
 
