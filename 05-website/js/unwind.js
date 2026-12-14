@@ -53,12 +53,12 @@ reservationForm.addEventListener('submit', event => {
         return;
     }
     const data = new FormData(reservationForm);
-    showDemoResult(reservationForm, 'Simulated reservation created', [
-        'Proposed Al Mugheirah day experience',
+    showDemoResult(reservationForm, 'Reservation preview created', [
+        'Sir Bani Yas Island – One Day Tour',
         `Preferred date: ${data.get('reservation-date')} · ${data.get('reservation-time')}`,
         `${chosenEstimate.students} student(s), ${chosenEstimate.companions} companion(s)`,
-        `Illustrative group total: ${aed(chosenEstimate.total)}`,
-        `Illustrative savings: ${aed(chosenEstimate.savings)}`
+        `Group total before VAT: ${aed(chosenEstimate.total)}`,
+        `Savings: ${aed(chosenEstimate.savings)}`
     ], true);
 });
 updateCalculator();

@@ -38,13 +38,13 @@ function showDemoResult(form, title, lines, downloadable = false) {
         result.append(paragraph);
     });
     const notice = document.createElement('p');
-    notice.textContent = 'Demo only. Nothing has been sent or stored by the website. No request is confirmed.';
+    notice.textContent = 'Simulation only — no booking has been made.';
     result.append(notice);
     if (downloadable) {
         const button = document.createElement('button');
         button.type = 'button';
         button.className = 'btn btn-outline';
-        button.textContent = 'Download demo summary';
+        button.textContent = 'Download reservation summary';
         button.addEventListener('click', () => {
             const blob = new Blob([`${title}\n${reference}\n\n${lines.join('\n')}\n\n${notice.textContent}\n`], {type:'text/plain;charset=utf-8'});
             const url = URL.createObjectURL(blob);
@@ -74,3 +74,10 @@ document.querySelectorAll('.demo-form:not(#trip-form):not(#reservation-form)').f
 document.querySelectorAll('.demo-form').forEach(form => form.addEventListener('input', () => {
     form.querySelector('.form-result').hidden = true;
 }));
+
+// Use the original Wikimedia file if its thumbnail is unavailable.
+document.querySelectorAll("img[data-photo-fallback]").forEach(img => {
+  const fallback = () => { if (img.dataset.photoFallback) { const url = img.dataset.photoFallback; delete img.dataset.photoFallback; img.src = url; } };
+  img.addEventListener("error", fallback);
+  if (img.complete && !img.naturalWidth) fallback();
+});
