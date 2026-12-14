@@ -133,9 +133,9 @@ The repository contains:
 
 - Full project proposal
 - Student survey findings
-- Survey questionnaire and responses
+- Raw Survey questionnaire and responses
 - Academic consultation and feedback report
-- Bab Al Nojoum business collaboration report
+- Collaboration reports and evidence
 - Supporting business correspondence
 
 ## 9. Team Members
