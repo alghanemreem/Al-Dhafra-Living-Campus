@@ -148,3 +148,7 @@ Abu Dhabi University
 ---
 
 *Connecting education, tourism and community to create lasting opportunities in Al Dhafra.*
+
+
+Disclamer:
+- AI tools, primarily ChatGPT, were used to assist with research, data analysis, documentation and website development. The team directed the project, evaluated AI-generated outputs, conducted surveys and business consultations, and made the final decisions regarding the proposed solution and its implementation.
