@@ -1,6 +1,6 @@
 **Tatweer Hackathon 2026 | Track 2: Community**
 
-# Al-Dhafra-Living-Campus
+# Al Dhafra Living Campus
 
 *Beyond the classroom. Beyond the festival.*
 
@@ -18,15 +18,23 @@ The initiative uses existing university activities, academic calendars and commu
 
 By introducing students to the region through university-organised trips and encouraging independent visits with friends and family, the initiative aims to generate sustained engagement with Al Dhafra and its local community.
 
-## 2. Problem Statement
+## 2. Our Approach
 
-While festivals bring considerable attention and economic activity to Al Dhafra, sustaining these benefits beyond festival periods remains a challenge.
+Rather than relying solely on attracting individual tourists, Al Dhafra Living Campus aims to generate recurring tourism demand through existing university networks, academic activities and student communication channels.
 
-Limited destination awareness, transportation difficulties and organisational challenges may prevent universities and students from fully utilising the region's existing resources.
+The initiative leverages existing tourism infrastructure and services, reducing the need for substantial initial capital investment while creating opportunities for local businesses and residents.
 
-Our initial focus is Al Mirfa, with the long-term objective of expanding across Al Dhafra.
+## 3. Problem Statement
 
-## 3. Our Solution
+While festivals attract considerable visitor activity to Al Dhafra, sustaining tourism-related economic opportunities beyond festival periods remains a challenge.
+
+Our preliminary survey of 50 students found that 52% had never visited Al Dhafra, while 60% rarely or never participated in university-organised trips. Despite this, 84% expressed strong interest in degree-related field trips.
+
+These findings suggest a potential opportunity to connect university students with Al Dhafra's existing educational, cultural and recreational experiences.
+
+The initiative initially targets universities in Abu Dhabi, Al Ain, Al Dhafra and Dubai, with the potential for wider expansion.
+
+## 4. Our Solution
 
 The initiative operates through two complementary branches, supported by a central digital platform.
 
@@ -71,7 +79,7 @@ All guides must meet applicable licensing, qualification and site-access require
 
 This feature aims to create additional employment and entrepreneurial opportunities for local residents while improving the quality of educational visits.
 
-## 4. Research and Validation
+## 5. Research and Validation
 
 To assess the relevance and potential feasibility of the initiative, we conducted student research and initiated consultations with academic staff and tourism businesses.
 
@@ -93,13 +101,28 @@ These findings reflect respondents' stated preferences and provide preliminary s
 ### Stakeholder Consultations
 
 - **Academic consultation:** Positive feedback regarding the educational value of field trips, prepared itineraries, qualified guides and suggested learning activities.
-- **Bab Al Nojoum:** A meeting was conducted to discuss student and companion discounts and affordable standalone activities for university groups. Further arrangements remain under consideration.
-- **Soon Holidays:** Expressed interest in discussing exclusive student rates and companion discounts.
+- **Bab Al Nojoum:** A meeting was conducted to discuss student and companion discounts and affordable standalone activities for university trips. 
+- **Soon Holidays:** A meeting was conducted to discuss dedicated educational wildlife and heritage itineraries for university groups, alongside discounted one-day tours for students and accompanying guests. The representative expressed interest in the initiative and indicated that a detailed proposal would be prepared. Final pricing and arrangements remain pending.
 - **Student Engagement Office:** Outreach has been initiated to explore university-organised activities and institutional feasibility. A response is pending.
 
-These discussions are exploratory and do not constitute formal partnerships or confirmed commercial agreements.
+These discussions are exploratory and do not constitute confirmed commercial agreements.
 
-## 5. Target Audience and Beneficiaries
+### Economic Potential
+
+Our preliminary economic assessment uses an estimated regional market of 100,000 university students across Abu Dhabi, Al Ain, Al Dhafra and Dubai.
+
+| Annual Market Penetration | Student Visits | Estimated Gross Visitor Expenditure |
+|---|---:|---:|
+| 0.1% | 100 | AED 20,000 |
+| 0.25% | 250 | AED 50,000 |
+| 0.5% | 500 | AED 100,000 |
+| 1% | 1,000 | AED 200,000 |
+
+These illustrative projections assume AED 200 in expenditure per student, including activities, food and local purchases. They exclude accompanying guests, repeat visits, overnight accommodation and wider economic multiplier effects.
+
+The full economic impact and market feasibility report is available in the repository. These projections represent potential expenditure rather than confirmed revenue or measured economic impact.
+
+## 6. Target Audience and Beneficiaries
 
 - University students
 - Lecturers and academic departments
@@ -109,29 +132,71 @@ These discussions are exploratory and do not constitute formal partnerships or c
 - Farms and family businesses
 - Local restaurants and activity providers
 
-## 6. Expected Community Impact
+## 7. Expected Community Impact
 
-The initiative aims to:
+Al Dhafra Living Campus aims to generate recurring economic and social benefits by encouraging university-organised and independent student visits throughout the year.
+
+### Who Benefits and How?
+
+| Beneficiary | Expected Benefit |
+|---|---|
+| Local tourism providers | Additional reservations and improved utilisation during quieter periods. |
+| Local guides | Paid guiding opportunities in heritage, culture, wildlife and ecology. |
+| Farms and family businesses | Additional income through educational visits, local experiences and product sales. |
+| Restaurants and local retailers | Increased spending on food, refreshments, handicrafts and souvenirs. |
+| Transportation and fuel providers | Additional demand associated with group and independent travel. |
+| Local residents | Potential employment and entrepreneurial opportunities. |
+| Universities and lecturers | Access to structured educational experiences and practical learning opportunities. |
+| Students and their companions | More affordable and accessible tourism experiences. |
+
+### Long-Term Community Benefits
 
 - Encourage recurring visits beyond festival periods.
-- Generate additional spending opportunities for local businesses.
-- Support employment and entrepreneurial opportunities for local residents.
-- Increase awareness of Al Dhafra's cultural heritage and natural environment.
-- Improve access to experiential learning for university students.
-- Encourage repeat visits and wider community engagement.
+- Support local businesses through direct and indirect tourism expenditure.
+- Increase awareness and appreciation of Al Dhafra's cultural heritage and natural environment.
+- Encourage repeat visits with friends and family.
+- Strengthen connections between university communities and Al Dhafra.
 
-By working with existing university structures and local tourism infrastructure, the initiative aims to establish a sustainable connection between university communities and Al Dhafra.
+By leveraging existing university structures and tourism infrastructure, the initiative aims to generate these benefits without requiring substantial initial investment in new physical infrastructure.
 
-## 7. Implementation Plan
+These benefits represent the project's expected impact and remain subject to implementation and actual participation.
 
-1. Conduct research and stakeholder consultations.
-2. Identify suitable destinations and develop educational and recreational itineraries.
-3. Build a digital platform prototype.
-4. Explore affordable group activities and student discount arrangements.
-5. Refine the initiative based on stakeholder feedback and assess its potential community impact.
-6. Explore expansion to additional destinations, businesses and universities.
+## 8. Working MVP
 
-## 8. Project Documentation
+The current website demonstrates:
+
+- Eight educational and recreational experiences.
+- Student and companion discount calculations.
+- Educational itineraries and suggested assignment templates.
+- Google Forms integration.
+- Simulated reservations.
+- Collaboration enquiries for local businesses and guides.
+
+The prototype was tested by two university students outside the project team. Their feedback highlighted ease of navigation and the usefulness of the discount calculator, while identifying opportunities to improve transportation information, itineraries and available dates.
+
+Reservations are simulated, and proposed commercial arrangements remain subject to confirmation.
+
+## 9. Implementation Plan
+
+### Completed
+
+- Student survey and analysis.
+- Academic and business consultations.
+- Competitor and market research.
+- Identification of suitable tourism experiences.
+- Development of educational and recreational experience categories.
+- Development and testing of the MVP website.
+- Preliminary economic impact and feasibility assessment.
+
+### Next Steps
+
+- Obtain detailed itineraries and quotations from tourism providers.
+- Explore institutional cooperation with universities across the uae.
+- Refine the platform based on user and stakeholder feedback.
+- Confirm pricing, discounts, transportation and operational arrangements.
+- Gradually expand the network of participating universities, businesses and local guides.
+
+## 10. Project Documentation
 
 The repository contains:
 
@@ -141,8 +206,11 @@ The repository contains:
 - Academic consultation and feedback report
 - Collaboration reports and evidence
 - Supporting business correspondence
+- Economic impact report
+- Competitor research
+- 
 
-## 9. Team Members
+## 11. Team Members
 
 - Reem AlGhanem
 - Maryam Jasim
@@ -154,4 +222,4 @@ Abu Dhabi University
 *Connecting education, tourism and community to create lasting opportunities in Al Dhafra.*
 
 
-Disclamer: AI tools, primarily ChatGPT, were used to assist with research, data analysis, documentation and website development. The team directed the project, evaluated AI-generated outputs, conducted surveys and business consultations, and made the final decisions regarding the proposed solution and its implementation.
+Disclaimer: AI tools, primarily ChatGPT, were used to assist with research, data analysis, documentation and website development. The team directed the project, evaluated AI-generated outputs, conducted surveys and business consultations, and made the final decisions regarding the proposed solution and its implementation.
