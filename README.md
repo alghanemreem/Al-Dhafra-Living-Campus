@@ -208,7 +208,6 @@ The repository contains:
 - Supporting business correspondence
 - Economic impact report
 - Competitor research
-- 
 
 ## 11. Team Members
 
