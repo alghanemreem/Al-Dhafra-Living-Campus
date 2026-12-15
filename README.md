@@ -1,12 +1,11 @@
 # Al-Dhafra-Living-Campus
-
+**Tatweer Hackathon 2026 | Track 2: Community**
 *Beyond the classroom. Beyond the festival.*
 
 A community-focused initiative connecting UAE universities with Al Dhafra through academic field trips, student outings and exclusive experiences.
 
-Live demo: https://alghanemreem.github.io/Al-Dhafra-Living-Campus/index.html
-
-**Tatweer Hackathon 2026 | Track 2: Community**
+[Live website](https://alghanemreem.github.io/Al-Dhafra-Living-Campus/)
+[Demonstration video](https://drive.google.com/file/d/1RRS-XdCrYj-Q9I9k6Nnb-cELYuVQ4jAn/view?usp=sharing)
 
 ## 1. Project Overview
 
