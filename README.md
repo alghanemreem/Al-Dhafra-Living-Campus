@@ -1,8 +1,8 @@
+**Tatweer Hackathon 2026 | Track 2: Community**
+
 # Al-Dhafra-Living-Campus
 
 *Beyond the classroom. Beyond the festival.*
-
-**Tatweer Hackathon 2026 | Track 2: Community**
 
 A community-focused initiative connecting UAE universities with Al Dhafra through academic field trips, student outings and exclusive experiences.
 
