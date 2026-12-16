@@ -122,6 +122,10 @@ These illustrative projections assume AED 200 in expenditure per student, includ
 
 The full economic impact and market feasibility report is available in the repository. These projections represent potential expenditure rather than confirmed revenue or measured economic impact.
 
+### Long-Term Sustainability
+
+Unlike seasonal events, the recurring nature of academic semesters and university activities provides an opportunity to generate tourism demand throughout much of the year. The initiative could remain financially sustainable by utilising existing infrastructure, minimising operational costs and exploring institutional support and commercial collaborations. Its flexible model also allows for gradual expansion to additional universities and local businesses, creating economic opportunities beyond festival periods.
+
 ## 6. Target Audience and Beneficiaries
 
 - University students
