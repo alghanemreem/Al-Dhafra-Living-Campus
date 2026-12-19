@@ -105,16 +105,33 @@ The calculator uses the following pricing model:
 
 Keep the CSS, JavaScript, images and resources in their original relative directories. Internet access is needed for Google Forms, external information links and remotely hosted images. No package installation or custom backend is required for the static website.
 
-## 5. Novelty and differentiation
+## 5. Novelty and Differentiation
 
-The innovation is in the application of existing web technologies to a university-centred tourism model, not in a new programming language, algorithm or AI system.
+Al Dhafra Living Campus introduces a university-focused approach to regional tourism by integrating academic field trips, university-organised recreational outings, independent student travel, student and companion discounts, and local collaboration within a single platform.
 
-- **Learn:** connects regional destinations with academic disciplines and suggested post-trip assignments, visible in the educational catalogue and academic toolkit.
-- **Explore:** provides a dedicated route for university-organised recreational outings rather than relying exclusively on individual tourist demand.
-- **Unwind:** models different discounts for students and accompanying guests, with an interactive estimate-to-reservation workflow.
-- **Join Us:** creates an entry point for qualified local guides and businesses to express interest in serving university communities.
+Unlike conventional tourism platforms that primarily target general visitors, or educational trip providers that commonly focus on school students, our initiative specifically addresses the academic, recreational and financial needs of university students.
 
-Together, these features demonstrate an approach intended to generate recurring visits through academic calendars and student networks, with opportunities for independent return visits beyond festival periods.
+### Key Differentiating Features
+
+- **Academic integration:** Field trips connected to university disciplines, supported by suggested learning activities and post-trip assignments that lecturers can adapt to their courses.
+- **Academic and non-academic experiences:** A unified platform serving lecturers, academic departments, Student Affairs, student clubs and independent student travellers.
+- **Student and companion discounts:** A pricing approach that encourages students to visit Al Dhafra with friends and family, extending the potential economic benefits beyond university-organised trips.
+- **Local guide and business network:** A dedicated channel for qualified local guides and businesses to express interest in providing educational experiences and student offers.
+- **Recurring tourism demand:** Utilising existing university networks and academic calendars to encourage visits beyond festival periods.
+- **Repeat-visit potential:** Introducing students to Al Dhafra through organised university trips while encouraging subsequent independent visits.
+
+### Where Judges Can See the Novelty
+
+| MVP feature | Location |
+|---|---|
+| Academic experiences and assignment resources | Learn |
+| University-organised recreational outings | Explore |
+| Student and companion discount calculator | Unwind |
+| Independent student travel and simulated reservations | Unwind |
+| Local guide and business collaboration | Join Us |
+| Integrated experience discovery and filtering | Home |
+
+The originality of the initiative lies in its university-centred model and the integration of these complementary services into one platform designed specifically for Al Dhafra. Rather than introducing a new technical algorithm, the project applies existing digital technologies to a distinct community and economic development opportunity.
 
 ## 6. What is real and what is simulated?
 
