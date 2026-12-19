@@ -101,11 +101,10 @@ These findings reflect respondents' stated preferences and provide preliminary s
 ### Stakeholder Consultations
 
 - **Academic consultation:** Positive feedback regarding the educational value of field trips, prepared itineraries, qualified guides and suggested learning activities.
-- **Bab Al Nojoum:** A meeting was conducted to discuss student and companion discounts and affordable standalone activities for university trips. 
-- **Soon Holidays:** A meeting was conducted to discuss dedicated educational wildlife and heritage itineraries for university groups, alongside discounted one-day tours for students and accompanying guests. The representative expressed interest in the initiative and indicated that a detailed proposal would be prepared. Final pricing and arrangements remain pending.
+- **Bab Al Nojoum:** A meeting was conducted to discuss student and companion discounts and affordable standalone activities for university trips. This discussion was exploratory and does not constitute confirmed commercial agreements.
+- **Soon Holidays:** A meeting was conducted to discuss dedicated educational wildlife and heritage itineraries for university groups, alongside discounted one-day tours for students and accompanying guests. The representative expressed interest in the initiative and indicated that a detailed proposal would be prepared. Following the 14 December consultation, the provider supplied a tailored written quotation on 19 December for a combined Sir Bani Yas wildlife and heritage programme (minimum 25 students; provisional 7 January 2027 slot; 20% student and 12.5% accompanying-adult discount). The independent offer allows up to three accompanying adults. Rates are AED 335.16 per student and AED 366.58 per accompanying adult incl. VAT; mainland transport is excluded. Availability, institutional approval and booking confirmation remain pending. The website calculator is an illustrative 30%/20% model and does not represent this quotation.
 - **Student Engagement Office:** Outreach has been initiated to explore university-organised activities and institutional feasibility. A response is pending.
 
-These discussions are exploratory and do not constitute confirmed commercial agreements.
 
 ### Economic Potential
 
