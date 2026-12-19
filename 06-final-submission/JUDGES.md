@@ -152,7 +152,11 @@ The originality of the initiative lies in its university-centred model and the i
 
 ## 7. Validation and supporting evidence
 
-Our project research includes a preliminary survey of 50 students, academic consultation and business discussions. The project README reports that two university students outside the team tested the MVP, highlighting ease of navigation and the usefulness of the calculator, while suggesting improvements to transportation information, itineraries and available dates. This is preliminary usability feedback, not large-scale validation.
+Our project research includes a preliminary survey of 50 students, academic consultation, business discussions and qualitative MVP feedback from four individuals outside the project team.
+
+Reviewers highlighted the platform's usability, student-focused concept, clear information and interactive discount calculator. They recommended improving transportation information, trip durations, itineraries, availability and adding an FAQ section.
+
+The full [MVP evaluation and user feedback](03-proof-of-concept/README.md) documents all four reviews, key findings and proposed improvements. This represents preliminary usability feedback rather than large-scale validation.
 
 Supporting documents and business correspondence are available in the [proof-of-concept folder](03-proof-of-concept/). The [demonstration video](https://drive.google.com/file/d/1RRS-XdCrYj-Q9I9k6Nnb-cELYuVQ4jAn/view?usp=sharing) provides a walkthrough alongside the live website.
 
