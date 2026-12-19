@@ -223,6 +223,8 @@ Abu Dhabi University
 ---
 
 *Connecting education, tourism and community to create lasting opportunities in Al Dhafra.*
+<img width="450" height="450" alt="qrcode_alghanemreem github io" src="https://github.com/user-attachments/assets/a8e73818-cdb1-4c92-936f-3d7ecf04bfe2" />
 
 
 Disclaimer: AI tools, primarily ChatGPT, were used to assist with research, data analysis, documentation and website development. The team directed the project, evaluated AI-generated outputs, conducted surveys and business consultations, and made the final decisions regarding the proposed solution and its implementation.
+
