@@ -175,7 +175,15 @@ The current website demonstrates:
 - Simulated reservations.
 - Collaboration enquiries for local businesses and guides.
 
-The prototype was tested by two university students outside the project team. Their feedback highlighted ease of navigation and the usefulness of the discount calculator, while identifying opportunities to improve transportation information, itineraries and available dates.
+The MVP received feedback from four individuals outside the project team, including two university students and two additional external reviewers.
+
+Their feedback highlighted the website's ease of navigation, professional design, clear separation of educational and recreational experiences, and usefulness of the interactive discount calculator.
+
+The evaluation identified opportunities to improve transportation information, trip durations, suggested itineraries, available dates and frequently asked questions regarding trips and reservations.
+
+These findings have informed our future development priorities.
+
+[View the full MVP evaluation and user feedback](03-proof-of-concept/README.md).
 
 Reservations are simulated, and proposed commercial arrangements remain subject to confirmation.
 
